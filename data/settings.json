@@ -1,0 +1,9 @@
+{
+  "homeLocationText": "Dublin, Ireland",
+  "globalFilters": { "radiusKm": 10 },
+  "providers": [
+    { "id": "daft", "name": "Daft", "enabled": false },
+    { "id": "myhome", "name": "MyHome", "enabled": false },
+    { "id": "mock", "name": "Mock", "enabled": true }
+  ]
+}
