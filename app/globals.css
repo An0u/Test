@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Leaflet CSS override for marker icons path quirks */
+.leaflet-container { height: 100%; width: 100%; }
